@@ -33,6 +33,8 @@ HTML は `screens/templates/`、画面別 CSS は `styles/screens/` に分かれ
 
 仕様のたたき台は [docs/requirements.md](docs/requirements.md) にあります。担当や画面はチームで調整してください。
 
+最終形態の受け入れテスト項目と、開発者3人の担当分担は [docs/test-plan.md](docs/test-plan.md) にあります。Excel版（証跡・スクリーンショット欄付き）は [docs/受け入れテスト.xlsx](docs/受け入れテスト.xlsx) にあります。デモモードとSupabaseモードの両方で実施し、高優先度項目をすべて合格させます。
+
 ## Supabase 接続（無料枠で試す場合）
 
 1. Supabase でプロジェクトを作成します。無料枠の利用条件・上限・休止条件は変更されることがあるため、利用前に Supabase の案内を確認してください。
